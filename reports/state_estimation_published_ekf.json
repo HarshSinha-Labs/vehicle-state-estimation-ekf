@@ -1,0 +1,33 @@
+{
+  "method": "Published ReV-StED u=9 bias-aware EKF baseline reproduction",
+  "parameter_source": "hschaefke/sideslip_bench configs/observers/ekf.json",
+  "protocol": "frozen sideslip_bench time-continuous 70/10/20 test split; recording 6 test tail (starts at row 47,394) and recording 7; causal state reset per segment; score after 20-sample warmup with speed >= 5 km/h",
+  "recordings": 2,
+  "samples_scored": 167234,
+  "test_split_rows": 187666,
+  "expected_manifest_test_rows": 187666,
+  "pooled_rmse_deg": 0.35595988568196857,
+  "pooled_mae_deg": 0.2589072399878877,
+  "pooled_p95_abs_error_deg": 0.6630003854178819,
+  "per_recording": [
+    {
+      "recording": "Recording_6_ReVSTED.csv",
+      "samples_scored": 133679,
+      "rmse_deg": 0.33732741156608237,
+      "mae_deg": 0.24761947250638353,
+      "p95_abs_error_deg": 0.5935418549071447
+    },
+    {
+      "recording": "Recording_7_ReVSTED.csv",
+      "samples_scored": 33555,
+      "rmse_deg": 0.42210164901489317,
+      "mae_deg": 0.30387631968271733,
+      "p95_abs_error_deg": 0.8977796129861195
+    }
+  ],
+  "limitations": [
+    "same research vehicle dataset used by the source benchmark; not independent vehicle validation",
+    "published parameters are tuned for this dataset and its documented protocol",
+    "not an F1 car model and not operational clearance"
+  ]
+}
